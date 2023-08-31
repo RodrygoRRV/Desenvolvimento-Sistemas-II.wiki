@@ -26,7 +26,19 @@
 ![image](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/assets/143665284/223a7437-ccd8-41fa-847a-8d39d03a0279)
 
 ## 2. Descrever os casos de uso de forma resumida;
-- C
+**Registro do Usuário;**  
+Usuário se registra na plataforma de forma valida, com login, senha e forma preferencial de pagamento.  
+
+ **Aluguel de Bicicleta;**  
+Usuário faz uso do aplicativo para liberação da bicicleta no posto mais próximo de sua localização.  
+
+ **Devolução de Bicicleta;**  
+Aplicativo informará o Usuário onde deverá ser feita a devolução da bicicleta baseado na localização mais próxima do Usuário.
+
+**Pagamento;**  
+O pagamento se dará mediante ao tempo de uso da bicicleta, o Usuário paga pelo meio preferido durante a devolução da bicicleta.  
+  
+
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 -A ideia é que a Bike-r exista como o "sistema", uma ponte entre o cliente e as empresas.

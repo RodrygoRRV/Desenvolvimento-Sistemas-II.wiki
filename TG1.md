@@ -40,6 +40,8 @@ O pagamento se dará mediante ao tempo de uso da bicicleta, o Usuário paga pelo
   
 
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+https://docs.google.com/spreadsheets/d/19HfU4LVnY0iX36moSf_oLO6IWm2Zr-8DnBneAjhI-Uo/edit?usp=sharing  
+
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 -A ideia é que a Bike-r exista como o "sistema", uma ponte entre o cliente e as empresas.
 ![DiagramaCasoDeUso](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/assets/143665284/c36072c5-beb8-45e4-90c6-072dd4af1b9e)

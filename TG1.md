@@ -7,10 +7,11 @@
 - Com o exponencial crescimento dos cidadãos nas cidades, o progresso da infraestrutura das cidades não conseguem dar conta de sanar plenamente os problemas de transito nas grandes cidades e metrópoles. Outro fator é o envelhecimento da população do pais, hoje em dia temos muito mais cidadãos de idade adulta e avançada comparado com as epocas anteriores, gerando um alto interesse em saúde.
  
 ## 3. A descrição sucinta do produto de software que será produzido;
-- Aluguel de bicicletas, através de um aplicativo que o usuário se registra, ele vai até um dos postos espalhados pela cidade e aluga sua bicicleta.
-As bicicletas e nem os postos não serão próprios da Bike-r a principio. O objetivo principal da Bike-r será atrair mais agentes a este cenario e alavancar o negócio.
+- Aluguel de bicicletas, através de um aplicativo, o usúario vai até um dos postos espalhados pela cidade e aluga sua bicicleta. As bicicletas e nem os postos serão próprios da Bike-r a principio. O objetivo principal da Bike-r será atrair mais agentes a este cenario e alavancar o negócio neste cenário, propagando uma melhoria na saúde e no ambiente.
  
 ## 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
+- População que deseja melhor saúde por meio de exercicios com bicicletas, como pessoas de idade avançada, aqueles que desejam uma forma alternativa de locomoção que não seja por trânsito, aqueles que desejam andar de bicicletas mas não tem a disponibilidade para obter ou armazenar uma.
+- Empresas que desejam entrar na area ou ter seu nome atrelado a uma causa de viés social.
 
 ## 5. Identifique os principais critérios de qualidade para o produto.
 

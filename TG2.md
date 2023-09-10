@@ -10,4 +10,13 @@
 * Consulta de localização de postos 1  
 ![172533777-4b471f0e-0168-40c8-a060-c0884461db04](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/assets/143665284/d150bd76-e454-43dd-9bc7-25fbdc12ae29)
 * Consulta de localização de postos 2  
-![172535445-ecd704f2-8338-4853-9573-cd9ea4d08702](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/assets/143665284/45050535-88d9-4c56-b144-b1340a256a6b)
+![161453574-75977e43-afc6-4e3e-9484-b726f570db7a](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/assets/143665284/5166ba02-d434-40ed-8241-827d0ef476fc)
+* Retirada da bicicleta  
+![161453794-7c4a15b4-e13e-4b4d-94ce-686447adfd9f](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/assets/143665284/b4dc64da-ff51-4c50-8348-4804e4f24e01)
+
+* Devolução da bicicleta  
+![161455438-f083379b-02d8-4340-ba37-0adf764826e2](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/assets/143665284/f301a340-e7aa-46d2-9bbf-908970dbe39a)
+
+* Tela de Pagamento  
+![image](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/assets/143665284/aecaeae9-8075-4179-98c4-88cae39d3dbd)
+

@@ -3,5 +3,6 @@
 > [Integrantes](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/wiki/Integrante)<br/>
 > [TG1](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/wiki/TG1)<br/>
 > [TG2](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/wiki/TG2)<br/>
+> [TG2](https://github.com/RodrygoRRV/Desenvolvimento-Sistemas-II/wiki/TG3)<br/>
 
 
